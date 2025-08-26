@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wool Demand</title>
+    <link rel="stylesheet" href="demand.css" />
+    <!-- Add your CSS file -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="navbar.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Navbar Section -->
+      <nav
+        class="navbar"
+        style="
+          position: fixed;
+          top: 0;
+          width: 100%;
+          left: 50%;
+          transform: translateX(-50%);
+        "
+      >
+        <div class="navcontainer">
+          <!-- Logo -->
+          <a href="#" class="logo">
+            <img
+              src="./images/DALL·E 2023-09-11 20.54.30 - Make exact like this image.png"
+              alt="logo"
+              height="50"
+              width="50"
+            />
+          </a>
+
+          <!-- Login and SignUp Buttons -->
+          <div
+            class="auth-buttons"
+            style="display: flex; gap: 10px; margin-left: 20px"
+          >
+            <a href="Log in.html" class="auth-button">Login</a>
+            <a href="signup.html" class="auth-button">SignUp</a>
+          </div>
+
+          <!-- Navbar Toggle Button for Mobile -->
+          <button class="nav-toggle" id="nav-toggle">☰</button>
+
+          <!-- Navbar Links -->
+          <ul class="nav-links" id="nav-links" style="margin-left: auto">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Services</a></li>
+            <li><a href="demand.html" class="active">Bulk Order</a></li>
+            <li><a href="Privacy policy.html">Privacy Policy</a></li>
+            <li><a href="terms and service.html">Terms and Services</a></li>
+            <li><a href="contributors/contributor.html">Contributors</a></li>
+          </ul>
+        </div>
+      </nav>
+      <br /><br /><br /><br /><br />
+      <h2>Submit Your Wool Demand</h2>
+  <p>We supply high-quality wool in bulk. Kindly enter your requirements, and our team will get back to you promptly.</p>
+
+      <!-- Demand Form -->
+      <form id="demandForm">
+        <label for="quantity">Quantity (in Tons):</label>
+        <input type="number" id="quantity" name="quantity" required placeholder="Enter quantity in kilograms" />
+    
+        <label for="quality">Quality:</label>
+        <input type="text" id="quality" name="quality" required placeholder="Specify quality (e.g., Grade A, Merino)" />
+    
+        <button type="submit">Submit Demand</button>
+      </form>
+
+    <!-- Pop-up Message -->
+    <div class="popup" id="popup">
+      <div class="popup-content">
+        <span class="close" id="closePopup">&times;</span>
+        <p>We will contact you within 1 hour.</p>
+      </div>
+    </div>
+
+    <!-- footer section  -->
+    <div style="height: 5px; background: linear-gradient(to right, #ff5757, #ff8e8e); margin-top: 12px;"></div>
+    <footer style="background: linear-gradient(to right, #000000, #434343); color: #ffffff; padding: 20px 15px; font-family: 'Arial', sans-serif; position: relative;">
+  <!-- Footer Container -->
+  <div class="footer-container" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px;">
+
+    <!-- Left Section (Logo and Description) -->
+    <div class="footer-left" style="flex: 2; min-width: 250px;">
+      <!-- Logo -->
+      <div class="footer-logo" style="margin-bottom: 10px; text-align: center;">
+        <div style="background-color: #2b2b2a; padding: 15px; border-radius: 6px; display: inline-block;">
+          <img src="images/DALL·E 2023-09-11 20.54.30 - Make exact like this image.png" alt="Logo" style="width: 40px; height: 40px; margin-bottom: 8px;">
+          <h1 style="margin: 0; font-size: 28px; font-weight: bold;">Wool Connect.</h1>
+        </div>
+      </div>
+      <!-- Description -->
+      <p style="font-size: 14px; line-height: 1.4; text-align: center;">
+        Wool is a natural, renewable fiber sourced from sheep and other animals, known for its warmth, softness, and durability. It’s perfect for creating comfortable, high-quality garments and textiles.
+      </p>
+    </div>
+
+    <!-- Quick Links Section -->
+    <div class="footer-section" style="flex: 1; min-width: 200px;">
+      <h2 style="font-size: 16px; margin-bottom: 8px;">Quick Links</h2>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="about.html" style="color: white; text-decoration: none; font-size: 14px;">Who We Are</a></li>
+        <li><a href="#" style="color: white; text-decoration: none; font-size: 14px;">Blog</a></li>
+        <li><a href="#" style="color: white; text-decoration: none; font-size: 14px;">Work With Us</a></li>
+        <li><a href="#" style="color: white; text-decoration: none; font-size: 14px;">Investor Relations</a></li>
+        <li><a href="contact.html" style="color: white; text-decoration: none; font-size: 14px;">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!---payments options-->
+<div class="footer-section" style="flex: 1; min-width: 200px; padding-bottom:15px;" >
+  <h2 style="font-size: 16px; margin-bottom: 8px; position: relative; top:3px; padding-bottom: 10px;">We Accept</h2>
+  <a href="https://pay.google.com/intl/en_in/about/" style="margin-left: 15px;"><i class="fa-brands fa-google-pay" title="Google pay" style=" color: white; transform: scale(1.8); padding-right: 20px;"></i></a>
+  <a href="https://www.apple.com/apple-pay/"><i class="fa-brands fa-apple-pay" title="Apple pay"  style=" color: white;  transform: scale(1.8); padding-right: 20px;"></i></a>
+  <a href="https://www.visa.co.in/"><i class="fa-brands fa-cc-visa" title="Visa pay"  style=" color: white;  transform: scale(1.8); padding-right: 20px;"></i></a>
+  <a href="https://www.mastercard.co.in/en-in.html"><i class="fa-brands fa-cc-mastercard" title="Mastercard"  style=" color: white;  transform: scale(1.8); padding-right: 20px;"></i></a>
+</div>
+    <!-- Learn More Section -->
+    <div class="footer-section" style="flex: 1; min-width: 200px;">
+      <h2 style="font-size: 16px; margin-bottom: 8px;">Learn More</h2>
+      <ul style="list-style: none; padding: 0;">
+        <li><a href="Privacy policy.html" style="color: white; text-decoration: none; font-size: 14px;">Privacy Policy</a></li>
+        <li><a href="terms and service.html" style="color: white; text-decoration: none; font-size: 14px;">Terms of Service</a></li>
+        <li><a href="contributors/contributor.html" style="color: white; text-decoration: none; font-size: 14px;">Our Contributors</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Social Links -->
+  <div class="social-links" style="text-align: center; margin-top: 20px;">
+    <ul style="list-style: none; padding: 0; display: flex; justify-content: center; gap: 15px;">
+      <li><a href="#" style="color: #ffffff; font-size: 18px; text-decoration: none;"><i class="fab fa-facebook-f"></i></a></li>
+      <li><a href="#" style="color: #ffffff; font-size: 18px; text-decoration: none;"><i class="fab fa-twitter"></i></a></li>
+      <li><a href="#" style="color: #ffffff; font-size: 18px; text-decoration: none;"><i class="fab fa-linkedin-in"></i></a></li>
+      <li><a href="#" style="color: #ffffff; font-size: 18px; text-decoration: none;"><i class="fab fa-youtube"></i></a></li>
+    </ul>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom" style="text-align: center; margin-top: 10px; font-size: 12px;">
+    <p>&copy; <span id="ThisYear">2025</span> Wool Connect. All rights reserved.</p>
+  </div>
+
+  <!-- Footer Bottom Border -->
+  <div style="height: 5px; background: linear-gradient(to right, #414141, #000000); margin-top: 12px;"></div>
+</footer>
+
+
+    <button id="scrollBtn" title="Go to top">
+      <i class="fa-solid fa-arrow-up fa-lg"></i>
+    </button>
+
+    <script src="demand.js"></script>
+    <!-- Add your JavaScript file -->
+  </body>
+</html>
